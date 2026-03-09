@@ -1,0 +1,6 @@
+#!/bin/bash
+# Voice Typing Tray — launches tray application
+# Usage: vtt [--model small] [--language auto] [--hotkey ctrl+space]
+DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+source "$DIR/venv/bin/activate"
+exec python3 "$DIR/voice-typing-tray.py" "$@"

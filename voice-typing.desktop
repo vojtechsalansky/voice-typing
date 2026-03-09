@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Voice Typing
+Comment=Dictate into any window with Ctrl+Space
+Exec=INSTALL_DIR/vtt --model large-v3 --language auto --hotkey ctrl+space
+Icon=audio-input-microphone
+Type=Application
+Categories=Utility;Accessibility;
+Keywords=voice;typing;dictation;whisper;speech;
+Terminal=false
+StartupNotify=false

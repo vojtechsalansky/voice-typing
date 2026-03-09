@@ -1,0 +1,6 @@
+#!/bin/bash
+# Voice Typing Daemon launcher
+# Usage: vtd [--model small] [--language en] [--hotkey f9]
+DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+source "$DIR/venv/bin/activate"
+exec python3 "$DIR/voice-typing-daemon.py" "$@"

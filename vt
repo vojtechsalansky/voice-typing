@@ -1,0 +1,6 @@
+#!/bin/bash
+# Voice Typing launcher — activates venv and runs voice-type.py
+# Usage: vt [--model small] [--language en] [--device cpu]
+DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+source "$DIR/venv/bin/activate"
+exec python3 "$DIR/voice-type.py" "$@"
